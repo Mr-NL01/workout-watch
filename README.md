@@ -4,6 +4,7 @@ Apple Watch custom workouts (`.workout`) for Bram's Rotterdam Marathon 2027 plan
 
 - `w/YYYY-MM-DD.workout`: one file per structured session, built from the plan by the `/strava` skill (`tools/build.py build`).
 - `w/next.workout`: copy of the next session (today or later, Amsterdam time). Moved forward every night by `.github/workflows/next.yml`.
+- `w/plan.json`: date, type, title, km and targets of every running session, read by the Home Screen widget.
 - `w/index.json`: every workout with date and title. `w/next.json`: which one `next.workout` holds.
 
 On the iPhone the "Add to Watch" Shortcut fetches

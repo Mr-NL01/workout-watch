@@ -1,0 +1,324 @@
+{
+ "sessions": [
+  {
+   "date": "2026-11-03",
+   "type": "quality",
+   "title": "Easy + 5x2min steady",
+   "km": 8,
+   "targets": {
+    "pace": [
+     "4:50",
+     "5:00"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "type": "easy",
+   "title": "Easy 6 km",
+   "km": 6,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "type": "strides",
+   "title": "Easy 5 km + 6 strides",
+   "km": 5,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "type": "long",
+   "title": "Long run 13 km",
+   "km": 13,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "type": "quality",
+   "title": "Fartlek 8x1min",
+   "km": 8,
+   "targets": {
+    "pace": [
+     "4:15",
+     "4:25"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "type": "strides",
+   "title": "Easy 7 km + 6 strides",
+   "km": 7,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "type": "long",
+   "title": "Long run 14 km",
+   "km": 14,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "type": "easy",
+   "title": "Recovery 6 km",
+   "km": 6,
+   "targets": {
+    "hr": [
+     145,
+     158
+    ]
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "type": "quality",
+   "title": "Threshold 3x8min",
+   "km": 10,
+   "targets": {
+    "pace": [
+     "4:35",
+     "4:45"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "type": "long",
+   "title": "Long run 14 km",
+   "km": 14,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "type": "strides",
+   "title": "Easy 6 km + 6 strides",
+   "km": 6,
+   "targets": {
+    "hr": [
+     150,
+     164
+    ]
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "type": "easy",
+   "title": "Easy 5 km (optional)",
+   "km": 5,
+   "targets": {
+    "hr": [
+     140,
+     158
+    ]
+   },
+   "optional": true
+  },
+  {
+   "date": "2026-11-24",
+   "type": "easy",
+   "title": "Drift test 60 min",
+   "km": 10,
+   "targets": {
+    "pace": "6:05"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "type": "strides",
+   "title": "Easy 6 km + 4 strides",
+   "km": 6,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "type": "test",
+   "title": "5 km test",
+   "km": 9,
+   "targets": {
+    "pace": "4:30"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "type": "quality",
+   "title": "Intervals 5x3min",
+   "km": 9,
+   "targets": {
+    "pace": [
+     "4:18",
+     "4:23"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "type": "long",
+   "title": "Long run 16 km",
+   "km": 16,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "type": "easy",
+   "title": "Easy 7 km",
+   "km": 7,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "type": "quality",
+   "title": "Intervals 4x3min",
+   "km": 8,
+   "targets": {
+    "pace": [
+     "4:18",
+     "4:23"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "type": "race",
+   "title": "Bruggenloop 15 km",
+   "km": 15,
+   "targets": {
+    "pace": [
+     "4:50",
+     "5:00"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "type": "easy",
+   "title": "Easy 7 km",
+   "km": 7,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "type": "strides",
+   "title": "Easy 7 km + 6 strides",
+   "km": 7,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "type": "easy",
+   "title": "Easy 5 km (optional)",
+   "km": 5,
+   "targets": {
+    "hr": [
+     140,
+     160
+    ]
+   },
+   "optional": true
+  },
+  {
+   "date": "2026-12-20",
+   "type": "long",
+   "title": "Long run 18 km",
+   "km": 18,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "type": "quality",
+   "title": "Threshold 2x12min",
+   "km": 10,
+   "targets": {
+    "pace": [
+     "4:43",
+     "4:48"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "type": "easy",
+   "title": "Christmas run 10 km with family",
+   "km": 10,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "type": "long",
+   "title": "Long run 16 km",
+   "km": 16,
+   "targets": {
+    "hr": [
+     150,
+     167
+    ]
+   }
+  }
+ ]
+}

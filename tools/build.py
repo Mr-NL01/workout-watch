@@ -3,7 +3,9 @@
   python3 tools/build.py build --schedule rotterdam-marathon-2027-schedule.md [--today YYYY-MM-DD]
       Writes w/YYYY-MM-DD.workout for every session with a `workout` block,
       w/index.json (all of them, by date), removes dated files no longer in the
-      schedule, then runs `next`. Needs PyYAML. Run by the /strava skill.
+      schedule, then runs `next`. Also writes w/plan.json: every running session
+      (date, type, title, km, targets) for the Home Screen widget. Needs PyYAML.
+      Run by the /strava skill.
 
   python3 tools/build.py next [--today YYYY-MM-DD]
       Copies the first workout dated today or later (Europe/Amsterdam) to
@@ -86,9 +88,28 @@ def parse_schedule(text):
     return sorted(sessions, key=lambda s: s["date"])
 
 
+def parse_plan(text):
+    """Every running session of the schedule, only the fields the widget shows (no descriptions)."""
+    import yaml
+    out = []
+    for m in re.finditer(r"```ya?ml\n(.*?)```", text, re.S):
+        wk = yaml.safe_load(m.group(1)) or {}
+        for s in wk.get("sessions") or []:
+            if s["type"] in ("rest", "strength"):
+                continue
+            e = {"date": str(s["date"]), "type": s["type"], "title": s["title"], "km": s["distance_km"]}
+            if s.get("targets"):
+                e["targets"] = s["targets"]
+            if s.get("optional"):
+                e["optional"] = True
+            out.append(e)
+    return sorted(out, key=lambda e: e["date"])
+
+
 def cmd_build(schedule, today):
     os.makedirs(W, exist_ok=True)
-    sessions = parse_schedule(open(schedule, encoding="utf-8").read())
+    text = open(schedule, encoding="utf-8").read()
+    sessions = parse_schedule(text)
     seen = {}
     for s in sessions:
         if s["date"] in seen:
@@ -106,8 +127,10 @@ def cmd_build(schedule, today):
     for f in removed:
         os.remove(os.path.join(W, f))
     json.dump(index, open(os.path.join(W, "index.json"), "w"), indent=1)
+    plan = parse_plan(text)
+    json.dump({"sessions": plan}, open(os.path.join(W, "plan.json"), "w"), indent=1)
     nxt = cmd_next(today)
-    return {"workouts": len(index), "written": written, "removed": removed, "next": nxt}
+    return {"workouts": len(index), "written": written, "plan": len(plan), "removed": removed, "next": nxt}
 
 
 def cmd_next(today):
